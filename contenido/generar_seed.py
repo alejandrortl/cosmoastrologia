@@ -28,17 +28,15 @@ MODULOS = [
      "Qué proponían y por qué.", False),
     (6, "comparativa", "Comparativa",
      "Las diferencias clave entre todas las visiones.", False),
-    (7, "astrologia", "Astrología",
-     "La astrología como sistema histórico y cultural: su origen babilonio, el zodiaco tropical frente al sidéreo y la precesión, cómo se calculan el ascendente y las casas a partir del cielo real, las variantes védica, china y maya, y qué dicen los estudios sobre su eficacia.", False),
-    (8, "esoterismo", "Astronomía y astrología esotéricas",
-     "La masonería y su simbolismo astral y el misticismo cristiano. La cábala (el Árbol de la Vida y las correspondencias planetarias) se resume aquí y se estudia a fondo en el curso de Cábala hermética.", False),
-    (9, "cronologias-en-disputa", "Cronologías en disputa",
+    (7, "esoterismo", "Astronomía esotérica",
+     "La masonería y su simbolismo astral, el misticismo cristiano y el calendario sagrado. La cábala (el Árbol de la Vida y las correspondencias planetarias) se resume aquí; la cábala y la astrología se estudian a fondo en el curso de Cábala hermética.", False),
+    (8, "cronologias-en-disputa", "Cronologías en disputa",
      "La cronología estándar académica frente a la «Nueva Cronología» de Anatoli Fomenko, atribuida a él y contrastada. Ninguna se da por sentada.", False),
 ]
 
 ARCHIVOS = {0: "modulo-00-introduccion.html", 1: "modulo-01-mirar-el-cielo.html",
             # Borradores: se cargan en la base de datos, pero el módulo sigue sin publicar
-            3: "modulo-03-cosmologias-antiguas.html", 7: "modulo-07-astrologia.html", 8: "modulo-08-esoterismo.html"}
+            3: "modulo-03-cosmologias-antiguas.html", 7: "modulo-07-esoterismo.html"}
 
 # Versiones para el visor guardadas en el almacén propio, limitadas a 2400 px de lado mayor
 # (3600 en el mapa de Gleason) para que el móvil no se quede sin memoria al ampliarlas.
@@ -187,20 +185,16 @@ APEP = imagen(
     "La serpiente Apep enroscada, en una pintura mural de una tumba egipcia, con un personaje que la sujeta junto a textos jeroglíficos.",
     "Pintura mural egipcia (autor anónimo); fotografía tomada del material de origen", "Obra en dominio público",
     alt="Pintura mural egipcia de la serpiente Apep enroscada")
-CARTA_ECLIPSE_2026 = imagen(
-    "esquema", "/img/modulo-7/carta-eclipse-2026-benicarlo.jpg", "https://www.astro-seek.com/",
-    "Carta astrológica del eclipse del 12 de agosto de 2026 calculada para la zona de Benicarló. Es un dibujo hecho por un programa a partir de las posiciones calculadas de los astros.",
-    "Astro-Seek.com", "Captura de la web del programa", fecha="2026")
 MEDIA_ESTACION_IA = imagen(
-    "ia", "/img/modulo-8/dias-media-estacion-ia.jpg", "https://en.wikipedia.org/wiki/Quarter_days",
+    "ia", "/img/modulo-7/dias-media-estacion-ia.jpg", "https://en.wikipedia.org/wiki/Quarter_days",
     "Esquema generado con IA de los días de media estación. Tiene dos errores: redondea todos los intervalos a 40 días (compáralo con la tabla) y sus grados no siguen la convención astrológica, que pone el 0° de Aries en el equinoccio de marzo. Se deja como ejercicio de corrección.",
     "Imagen generada por IA (autor desconocido)", "Uso educativo")
 KIRCHER_254 = imagen(
-    "obra", "/img/modulo-8/kircher-tabla-254.jpg", "https://www.hab.de/",
+    "obra", "/img/modulo-7/kircher-tabla-254.jpg", "https://www.hab.de/",
     "La tabla de correspondencias de dioses de Athanasius Kircher (siglo XVII), en la página 254 del libro III, «Mystagogia», según la copia digital de la Herzog August Bibliothek de Wolfenbüttel.",
     "Athanasius Kircher. Herzog August Bibliothek Wolfenbüttel", "Obra en dominio público", fecha="Siglo XVII")
 TETRAMORFOS = imagen(
-    "esquema", "/img/modulo-8/tetramorfos-timpano.jpg", "https://en.wikipedia.org/wiki/Tetramorph",
+    "esquema", "/img/modulo-7/tetramorfos-timpano.jpg", "https://en.wikipedia.org/wiki/Tetramorph",
     "Dibujo de un tímpano románico con Cristo dentro de la mandorla (marcada en rojo) y los cuatro seres del tetramorfos: el ángel y el águila arriba, el león y el toro abajo.",
     "Dibujo de un tímpano románico, con anotación añadida; tomado del material de origen", "Obra en dominio público")
 
@@ -330,10 +324,9 @@ EXTRAS = {
     (1, SEC_ECLIPSES, "Loughcrew: ¿un eclipse grabado en piedra hace más de 5.000 años?"): [LOUGHCREW_C16, LOUGHCREW_SOL, LOUGHCREW_IA],
     (1, SEC_ECLIPSES, "España: dos tríos de eclipses en algo más de un siglo"): [MAPA_IGN_2026, MAPA_IGN_2027, MAPA_IGN_2028],
     (3, "Egipto: Osiris, la Luna y los eclipses", "Apep, la serpiente que ataca al Sol"): [APEP],
-    (7, "Leer un eclipse en una carta astrológica", "La carta del eclipse del 12 de agosto de 2026"): [CARTA_ECLIPSE_2026],
-    (8, "El calendario sagrado y el cielo", "Los días de media estación"): [MEDIA_ESTACION_IA],
-    (8, "Dioses y planetas", "La tabla de Athanasius Kircher"): [KIRCHER_254],
-    (8, "Dioses y planetas", "El tetramorfos y los signos fijos"): [TETRAMORFOS],
+    (7, "El calendario sagrado y el cielo", "Los días de media estación"): [MEDIA_ESTACION_IA],
+    (7, "Dioses y planetas", "La tabla de Athanasius Kircher"): [KIRCHER_254],
+    (7, "Dioses y planetas", "El tetramorfos"): [TETRAMORFOS],
     (1, SEC_PLANETAS, MOD): [
         widget("animacion", "retrogrado", "Animación", "Tres modelos comparados",
                "Un mismo bucle de Marte con tres disposiciones: la heliocéntrica de Copérnico y Kepler, la geocéntrica de Ptolomeo con epiciclos y la de la Flat Earth Society, con los planetas girando alrededor de un Sol que da vueltas sobre el centro del plano. Esquemas simplificados.")],
