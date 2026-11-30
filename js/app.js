@@ -49,13 +49,13 @@ async function modulos() {
 /* ---------------- Portada ---------------- */
 
 async function portada() {
-  document.title = 'Cosmoastrología — astronomía y astrología comparada';
+  document.title = 'Cosmoastrología — astronomía y cosmologías comparadas';
   principal.innerHTML = `
     <section class="portada">
       <canvas aria-hidden="true"></canvas>
       <div class="portada-texto">
         <h1>El cielo, leído de muchas maneras</h1>
-        <p>Un curso de astronomía y astrología comparada. Primero, lo que cualquiera puede observar; después, cómo lo explica cada cosmovisión, con su propia lógica y sus propias fuentes.</p>
+        <p>Un curso de astronomía y cosmologías comparadas. Primero, lo que cualquiera puede observar; después, cómo lo explica cada cosmovisión, con su propia lógica y sus propias fuentes.</p>
         <div class="acciones">
           <a class="boton" href="/modulo/mirar-el-cielo" data-enlace>Empezar por el módulo 1</a>
           <a class="boton secundario" href="/modulo/introduccion" data-enlace>Leer los principios del curso</a>

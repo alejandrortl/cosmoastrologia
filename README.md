@@ -1,6 +1,6 @@
 # Cosmoastrología
 
-Curso de astronomía y astrología comparada: lo que se observa en el cielo y cómo lo explica cada cosmovisión. Cada módulo se puede **leer** o **escuchar** como un audiolibro, y lleva **animaciones e interactivos** para ver los fenómenos en movimiento.
+Curso de astronomía y cosmologías comparadas: lo que se observa en el cielo y cómo lo explica cada cosmovisión. Cada módulo se puede **leer** o **escuchar** como un audiolibro, y lleva **animaciones e interactivos** para ver los fenómenos en movimiento.
 
 ## Cómo está hecho
 
@@ -44,3 +44,7 @@ Para publicar un módulo nuevo basta con cargar sus secciones y bloques y poner 
 1. En vercel.com, **Add New → Project** e importa este repositorio.
 2. Framework: **Other**. Sin comando de build ni directorio de salida.
 3. Deploy. Cada cambio que llegue a `main` se publica solo.
+
+## Astrología
+
+Desde el 29-11-2026 la astrología se estudia en el curso de Cábala hermética. Aquí el zodiaco se explica como división del cielo, y lo que era astrología (el antiguo módulo 7 y las lecturas astrológicas del módulo de esoterismo) está guardado íntegro en `contenido/para-cabala-hermetica/`.
