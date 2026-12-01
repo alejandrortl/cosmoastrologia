@@ -36,13 +36,11 @@ export function retrogrado(contenedor) {
   let ctx, ancho, alto;
   let modelo = 'helio';
   let estela = false;
-  let pl, VENTANA, lon0, rango, t;
+  // INICIO y FIN, en años desde la oposición (o la conjunción inferior); VEL, años por segundo
+  let pl, INICIO, FIN, VEL, muestras, latMin, latMax, mitadFranja, estrellas, t;
   // Más allá de Marte, las distancias se comprimen (raíz cuadrada) para que quepa la órbita
   // de la Tierra; las direcciones, y por tanto el bucle de abajo, no cambian.
   let escala;
-  const fondo = [];
-  const rnd = azar(5);
-  for (let i = 0; i < 70; i++) fondo.push([rnd(), rnd(), 0.4 + rnd() * 1.1]);
 
   // Posiciones reales (en UA) en el instante t, en años desde la oposición o la conjunción inferior
   function posiciones(s) {
@@ -54,12 +52,33 @@ export function retrogrado(contenedor) {
       z: pl.R * Math.sin(ap - pl.nodo) * Math.sin(INCLINACION),
     };
     const dx = planeta.x - tierra.x, dy = planeta.y - tierra.y;
-    return { at, ap, lon: Math.atan2(dy, dx), lat: Math.atan2(planeta.z, Math.hypot(dx, dy)) };
+    const lat = Math.atan2(planeta.z, Math.hypot(dx, dy));
+    // Altura en la franja: en los exteriores, respecto a la latitud que tendría visto desde el Sol,
+    // para que el bucle no quede aplastado por la deriva lenta de toda la vuelta
+    const alto = pl.interior ? lat : lat - Math.asin(planeta.z / pl.R);
+    return { at, ap, lon: Math.atan2(dy, dx), lat, alto };
+  }
+
+  const envolver = (a) => Math.atan2(Math.sin(a), Math.cos(a));
+  // La franja de cielo de abajo se queda quieta mientras el planeta hace un bucle (alrededor de
+  // cada oposición, o de cada conjunción inferior en Mercurio y Venus) y, entre un bucle y el
+  // siguiente, se desliza hacia el este hasta el próximo. Así cada bucle se dibuja entero
+  // contra unas estrellas quietas.
+  let sinodico;
+  const suave = (x) => x * x * (3 - 2 * x);
+  function centroFranja(s) {
+    // Bucle anterior (k) y fracción del camino hasta el siguiente (k + 1)
+    const k = Math.floor(s / sinodico);
+    const g = s / sinodico - k;
+    const quieto = Math.min(0.45, Math.max(0.25, -INICIO / sinodico)); // tramo quieto a cada lado
+    const lonA = posiciones(k * sinodico).lon, lonB = posiciones((k + 1) * sinodico).lon;
+    const avance = (((lonB - lonA) % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI); // siempre hacia el este
+    const u = Math.min(1, Math.max(0, (g - quieto) / (1 - 2 * quieto)));
+    return lonA + avance * suave(u);
   }
 
   // Puntos del dibujo de arriba, en unidades del dibujo, con el centro de la vista en (0, 0)
-  function escena(s) {
-    const p = posiciones(s);
+  function escena(p) {
     const rT = escala(1), rP = escala(pl.R);
     const uT = unitario(p.at), uP = unitario(p.ap);
     if (modelo === 'helio') {
@@ -84,24 +103,40 @@ export function retrogrado(contenedor) {
   function elegirPlaneta(clave) {
     pl = PLANETAS[clave];
     escala = pl.R > 2 ? (r) => Math.sqrt(r) : (r) => r;
-    // Ventana: unas tres veces lo que dura medio retroceso, sin pasar de casi medio periodo sinódico
-    const sinodico = 1 / Math.abs(1 - 1 / pl.T);
+    // Recorrido: al menos una vuelta entera del planeta alrededor del Sol, un año de la Tierra
+    // y un periodo sinódico (de un bucle al siguiente). Empieza un poco antes del primer bucle.
+    sinodico = 1 / Math.abs(1 - 1 / pl.T);
     let medio = 0;
     const paso = sinodico / 4000;
     for (let s = paso; s < sinodico / 2; s += paso) {
-      const d = posiciones(s).lon - posiciones(s - paso).lon;
-      if (Math.atan2(Math.sin(d), Math.cos(d)) > 0) { medio = s; break; }
+      if (envolver(posiciones(s).lon - posiciones(s - paso).lon) > 0) { medio = s; break; }
     }
-    VENTANA = Math.min(medio * 3, sinodico * 0.35);
-    lon0 = posiciones(0).lon;
-    rango = { lonMin: Infinity, lonMax: -Infinity, latMin: Infinity, latMax: -Infinity };
-    for (let s = -VENTANA; s <= VENTANA; s += VENTANA / 120) {
-      const q = posiciones(s);
-      const d = Math.atan2(Math.sin(q.lon - lon0), Math.cos(q.lon - lon0));
-      rango.lonMin = Math.min(rango.lonMin, d); rango.lonMax = Math.max(rango.lonMax, d);
-      rango.latMin = Math.min(rango.latMin, q.lat); rango.latMax = Math.max(rango.latMax, q.lat);
-    }
-    t = -VENTANA;
+    INICIO = -Math.min(medio * 3, sinodico * 0.35);
+    FIN = INICIO + Math.max(1, pl.T, sinodico);
+    // Unos seis segundos por bucle, sin que la vuelta entera pase de unos tres minutos
+    VEL = Math.max(sinodico / 6, (FIN - INICIO) / 180);
+    muestras = [];
+    const dt = Math.min(sinodico, 1) / 90;
+    for (let s = INICIO; s <= FIN + dt / 2; s += dt) muestras.push({ s, ...posiciones(s) });
+    latMin = Math.min(...muestras.map((q) => q.alto));
+    latMax = Math.max(...muestras.map((q) => q.alto));
+    // Anchura: el bucle, con un margen a cada lado
+    const lon0 = posiciones(0).lon;
+    mitadFranja = 1.3 * Math.max(...muestras.filter((q) => q.s <= -INICIO).map((q) => Math.abs(envolver(q.lon - lon0))));
+    // Estrellas repartidas por toda la vuelta del cielo, con la misma densidad en cualquier planeta
+    const rnd = azar(5);
+    estrellas = [];
+    const n = Math.min(5000, Math.round((70 * Math.PI) / mitadFranja));
+    for (let i = 0; i < n; i++) estrellas.push([rnd() * 2 * Math.PI, rnd(), 0.4 + rnd() * 1.1]);
+    t = INICIO;
+  }
+
+  // Muestras del recorrido hasta el instante actual, terminadas en la posición exacta de ahora
+  function hastaAhora() {
+    const r = [];
+    for (const q of muestras) { if (q.s > t) break; r.push(q); }
+    r.push({ s: t, ...posiciones(t) });
+    return r;
   }
 
   const fuente = () => `500 ${Math.round(12 * escalaLetra())}px "IBM Plex Sans", system-ui, sans-serif`;
@@ -122,7 +157,7 @@ export function retrogrado(contenedor) {
       : modelo === 'geo' && pl.interior ? (rT + rP) * 1.12 : rT + rP;
     const k = Math.min(ancho * 0.42, altoArriba * 0.42) / extension;
     const aP = (q) => ({ x: cx + q.x * k, y: cy - q.y * k });
-    const e = escena(t);
+    const e = escena(posiciones(t));
     const S = aP(e.sol), T = aP(e.tierra), M = aP(e.planeta);
     const C = { x: cx, y: cy };
 
@@ -195,6 +230,10 @@ export function retrogrado(contenedor) {
     ctx.fillStyle = 'rgba(235,229,213,.6)';
     const titulo = { helio: 'Modelo heliocéntrico (Copérnico, Kepler)', geo: 'Modelo geocéntrico (Ptolomeo)', plano: 'Modelo plano (Flat Earth Society)' }[modelo];
     ctx.fillText(titulo, 14, 20);
+    ctx.textAlign = 'right';
+    const años = (x) => x.toLocaleString('es-ES', { maximumFractionDigits: 1, minimumFractionDigits: 1 });
+    ctx.fillText(`Año ${años(t - INICIO)} de ${años(FIN - INICIO)}`, ancho - 14, 38);
+    ctx.textAlign = 'left';
     const avisos = [];
     if (pl.R > 2) avisos.push('Distancias comprimidas');
     if (pl.telescopio && modelo !== 'helio') avisos.push(`${pl.nombre}: solo con telescopio; ${modelo === 'geo' ? 'Ptolomeo no lo conocía' : 'misma disposición aplicada'}`);
@@ -225,57 +264,65 @@ export function retrogrado(contenedor) {
   // Estela: el camino que han dejado el planeta (y la Tierra, en el heliocéntrico) desde el
   // principio del recorrido
   function dibujarEstela(aP) {
-    const paso = VENTANA / 150;
+    const camino = hastaAhora();
     const trazo = (clave, c) => {
       ctx.strokeStyle = c;
-      ctx.lineWidth = 2;
+      ctx.lineWidth = 1.5;
       ctx.beginPath();
-      for (let s = -VENTANA; s <= t + 1e-9; s += paso) {
-        const q = aP(escena(s)[clave]);
-        if (s === -VENTANA) ctx.moveTo(q.x, q.y); else ctx.lineTo(q.x, q.y);
-      }
-      const q = aP(escena(t)[clave]);
-      ctx.lineTo(q.x, q.y);
+      camino.forEach((q, i) => {
+        const P = aP(escena(q)[clave]);
+        if (i === 0) ctx.moveTo(P.x, P.y); else ctx.lineTo(P.x, P.y);
+      });
       ctx.stroke();
       ctx.lineWidth = 1;
     };
-    if (modelo === 'helio') trazo('tierra', 'rgba(91,143,214,.8)');
-    else trazo('sol', 'rgba(242,207,114,.5)');
-    trazo('planeta', colorTenue(.85));
+    if (modelo === 'helio') trazo('tierra', 'rgba(91,143,214,.7)');
+    else trazo('sol', 'rgba(242,207,114,.45)');
+    trazo('planeta', colorTenue(.8));
   }
 
   function dibujarFranja(p, altoArriba) {
-    // --- Franja de cielo vista desde la Tierra ---
+    // --- Franja de cielo vista desde la Tierra, con el este a la izquierda ---
     const y0 = altoArriba + 10, hFranja = alto - y0 - 10;
+    const c0 = centroFranja(t);
+    const aPantalla = (lon, lat) => ({
+      x: ancho / 2 - (envolver(lon - c0) / mitadFranja) * (ancho / 2 - 20),
+      y: y0 + hFranja * (0.78 - ((lat - latMin) / (latMax - latMin || 1)) * 0.5),
+    });
     ctx.fillStyle = '#0a1224';
     ctx.fillRect(10, y0, ancho - 20, hFranja);
-    for (const [fx, fy, fr] of fondo) {
-      ctx.fillStyle = 'rgba(243,236,216,.55)';
-      ctx.beginPath(); ctx.arc(10 + fx * (ancho - 20), y0 + fy * hFranja, fr, 0, Math.PI * 2); ctx.fill();
-    }
     ctx.save();
     ctx.beginPath(); ctx.rect(10, y0, ancho - 20, hFranja); ctx.clip();
-    // Encajar todo el recorrido de la ventana en la franja (el este, a la izquierda)
-    const aPantalla = (q) => {
-      let d = q.lon - lon0;
-      d = Math.atan2(Math.sin(d), Math.cos(d));
-      const fx = (d - rango.lonMin) / (rango.lonMax - rango.lonMin || 1);
-      const fy = (q.lat - rango.latMin) / (rango.latMax - rango.latMin || 1);
-      return { x: ancho - 40 - fx * (ancho - 80), y: y0 + hFranja * (0.78 - fy * 0.5) };
-    };
+    ctx.fillStyle = 'rgba(243,236,216,.55)';
+    for (const [lon, fy, fr] of estrellas) {
+      if (Math.abs(envolver(lon - c0)) > mitadFranja * 1.05) continue;
+      const P = aPantalla(lon, 0);
+      ctx.beginPath(); ctx.arc(P.x, y0 + fy * hFranja, fr, 0, Math.PI * 2); ctx.fill();
+    }
+    // El Sol, cuando cae dentro de la franja (siempre, en Mercurio y Venus)
+    const lonSol = p.at + Math.PI;
+    if (Math.abs(envolver(lonSol - c0)) < mitadFranja * 1.05) {
+      const P = aPantalla(lonSol, 0);
+      punto(P, 7, '#f2cf72');
+      ctx.fillStyle = 'rgba(235,229,213,.8)';
+      ctx.textAlign = 'center';
+      ctx.fillText('Sol', P.x, P.y - 12);
+      ctx.textAlign = 'left';
+    }
+    // Camino del planeta: solo el tramo que cae dentro de la franja
     ctx.strokeStyle = colorTenue(.85);
     ctx.lineWidth = 2;
     ctx.beginPath();
-    const paso = VENTANA / 150;
-    for (let s = -VENTANA; s <= t + 1e-9; s += paso) {
-      const q = aPantalla(posiciones(s));
-      if (s === -VENTANA) ctx.moveTo(q.x, q.y); else ctx.lineTo(q.x, q.y);
+    let dentro = false;
+    for (const q of hastaAhora()) {
+      if (Math.abs(envolver(q.lon - c0)) > mitadFranja * 1.1) { dentro = false; continue; }
+      const P = aPantalla(q.lon, q.alto);
+      if (dentro) ctx.lineTo(P.x, P.y); else ctx.moveTo(P.x, P.y);
+      dentro = true;
     }
-    const a = aPantalla(p);
-    ctx.lineTo(a.x, a.y);
     ctx.stroke();
     ctx.lineWidth = 1;
-    punto(a, 5, pl.color);
+    punto(aPantalla(p.lon, p.alto), 5, pl.color);
     ctx.restore();
     ctx.fillStyle = 'rgba(235,229,213,.7)';
     ctx.fillText('El cielo visto desde la Tierra', 18, y0 + 18);
@@ -293,19 +340,20 @@ export function retrogrado(contenedor) {
       geo: `Animación, modelo geocéntrico de Ptolomeo: ${n} gira en un epiciclo cuyo centro recorre un deferente alrededor de la Tierra; abajo, el mismo bucle visto contra las estrellas.`,
       plano: `Animación, modelo plano según la Flat Earth Society: el Sol da vueltas sobre el centro del plano y ${n} gira alrededor del Sol; abajo, el mismo bucle visto contra las estrellas.`,
     }[modelo];
-    canvas.setAttribute('aria-label', d + (estela ? ' Arriba se ve la estela del recorrido.' : ''));
+    const años = Math.round((FIN - INICIO) * 10) / 10;
+    canvas.setAttribute('aria-label', `${d} El recorrido dura ${String(años).replace('.', ',')} años, una vuelta entera.` + (estela ? ' Arriba se ve la estela del recorrido.' : ''));
   }
 
   function preparar() { ({ ctx, ancho, alto } = ajustarLienzo(canvas, 0.95)); }
 
   elegirPlaneta('marte');
   const anim = bucle(canvas, (dt) => {
-    t += dt * 0.11 * (VENTANA / 0.3); // cada bucle dura lo mismo, sea cual sea el planeta
-    if (t > VENTANA) t = -VENTANA;
+    t += dt * VEL;
+    if (t > FIN) t = INICIO;
     dibujar();
   });
   preparar();
-  if (sinMovimiento()) { t = VENTANA / 2; anim.pausar(); }
+  if (sinMovimiento()) { t = INICIO + (FIN - INICIO) / 2; anim.pausar(); }
   describir();
   dibujar();
 
@@ -357,7 +405,7 @@ export function retrogrado(contenedor) {
     grupo('Planeta', bPlanetas),
     grupo('Modelo', bModelos),
     bEstela, bPausa,
-    boton('Empezar de nuevo', () => { t = -VENTANA; dibujar(); }),
+    boton('Empezar de nuevo', () => { t = INICIO; dibujar(); }),
   );
 
   const ro = new ResizeObserver(() => { if (Math.abs(canvas.clientWidth - ancho) > 2) { preparar(); dibujar(); } });
