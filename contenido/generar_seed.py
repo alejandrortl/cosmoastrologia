@@ -329,7 +329,7 @@ EXTRAS = {
     (7, "Dioses y planetas", "El tetramorfos"): [TETRAMORFOS],
     (1, SEC_PLANETAS, MOD): [
         widget("animacion", "retrogrado", "Animación", "Tres modelos comparados",
-               "Un mismo bucle de Marte con tres disposiciones: la heliocéntrica de Copérnico y Kepler, la geocéntrica de Ptolomeo con epiciclos y la de la Flat Earth Society, con los planetas girando alrededor de un Sol que da vueltas sobre el centro del plano. Esquemas simplificados.")],
+               "Elige un planeta y un modelo: el mismo bucle con tres disposiciones, la heliocéntrica de Copérnico y Kepler, la geocéntrica de Ptolomeo con epiciclos y la de la Flat Earth Society, con los planetas girando alrededor de un Sol que da vueltas sobre el centro del plano. «Dejar estela» dibuja arriba el camino recorrido. En Mercurio y Venus, Ptolomeo hacía que el centro del epiciclo siguiera la línea Tierra-Sol. Urano y Neptuno solo se ven con telescopio y Ptolomeo no los conocía: se les aplica la misma construcción. Más allá de Marte las distancias están comprimidas. Órbitas circulares e inclinación exagerada: esquemas simplificados, no a escala.")],
     (1, SEC_FIGURAS, "Las figuras que conviene aprender primero"): [
         widget("interactivo", "figuras-cielo", "Interactivo", "Observación",
                "Elige una figura y mírala primero solo con sus estrellas, como en el cielo; o ponte a prueba. El mapa tiene el norte arriba y el este a la izquierda, como el cielo al mirar hacia arriba. Estrellas y líneas: d3-celestial de Olaf Frohn (catálogo Hipparcos).")],
