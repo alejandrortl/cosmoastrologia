@@ -199,6 +199,11 @@ TETRAMORFOS = imagen(
     "Dibujo de un tímpano románico con Cristo dentro de la mandorla (marcada en rojo) y los cuatro seres del tetramorfos: el ángel y el águila arriba, el león y el toro abajo.",
     "Dibujo de un tímpano románico, con anotación añadida; tomado del material de origen", "Obra en dominio público")
 
+ESQUEMA_DIEZ_CIELOS = imagen(
+    "esquema", "/img/modulo-7/diez-cielos-esquema.svg", "https://es.wikipedia.org/wiki/Sistema_ptolemaico",
+    "Esquema del curso: los cielos del cosmos geocéntrico de Ptolomeo, de la Tierra al Primer Móvil, con la sefirá del árbol de la vida que la tradición hermética asocia a cada uno y el tiempo que tarda cada cielo en dar la vuelta al zodiaco visto desde la Tierra. Simplificado y no a escala.",
+    "Esquema del curso", "Uso educativo",
+    alt="Nueve anillos concéntricos alrededor de la Tierra, cada uno con su sefirá, su astro y su periodo")
 LAMINA_CAMINO_SOL = imagen(
     "esquema", "/img/modulo-7/camino-del-sol.png", "https://es.wikipedia.org/wiki/Solsticio",
     "Lámina del curso: la altura del Sol a mediodía a lo largo del año, vista desde el hemisferio norte, con los equinoccios, los solsticios, los días de media estación y las fiestas que la tradición sitúa en ellos. Los signos son doce tramos iguales del año contados desde el equinoccio de marzo, no las constelaciones. Es un dibujo hecho por el curso, no una medición.",
@@ -340,6 +345,7 @@ EXTRAS = {
     (7, "Dioses y planetas", "La tabla de Athanasius Kircher"): [KIRCHER_254],
     (7, "Dioses y planetas", "El tetramorfos"): [TETRAMORFOS],
     (7, "El calendario sagrado y el cielo", "El camino del Sol a lo largo del año"): [LAMINA_CAMINO_SOL],
+    (7, "Dioses y planetas", "El árbol de la vida como mapa del cielo"): [ESQUEMA_DIEZ_CIELOS],
     (7, "Elementos, ciclos y edades del mundo", "Los cuatro ríos del Edén y los sólidos de Platón"): [LAMINA_CUATRO_RIOS],
     (1, SEC_PLANETAS, MOD): [
         widget("animacion", "retrogrado", "Animación", "Tres modelos comparados",
