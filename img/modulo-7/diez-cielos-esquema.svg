@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1400" width="1200" height="1400" font-family="Alegreya Sans, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1200" height="1400" fill="#EEF3F6"/>
+<text x="60" y="78" font-size="40" fill="#14284B" font-family="Marcellus, Georgia, serif">Los diez cielos y las diez sefirot</text>
+<text x="60" y="118" font-size="22" fill="#3F5878">El cosmos geocéntrico de Ptolomeo, con la sefirá que la tradición hermética asocia a cada cielo</text>
+<circle cx="600" cy="700" r="530" fill="#F6D9C8" stroke="#14284B" stroke-width="1.6"/>
+<circle cx="600" cy="700" r="478" fill="#DCE6EE" stroke="#14284B" stroke-width="1.6"/>
+<circle cx="600" cy="700" r="426" fill="#E9F0F5" stroke="#14284B" stroke-width="1.6"/>
+<circle cx="600" cy="700" r="374" fill="#DCE6EE" stroke="#14284B" stroke-width="1.6"/>
+<circle cx="600" cy="700" r="322" fill="#E9F0F5" stroke="#14284B" stroke-width="1.6"/>
+<circle cx="600" cy="700" r="270" fill="#F6D9C8" stroke="#14284B" stroke-width="1.6"/>
+<circle cx="600" cy="700" r="218" fill="#E9F0F5" stroke="#14284B" stroke-width="1.6"/>
+<circle cx="600" cy="700" r="166" fill="#DCE6EE" stroke="#14284B" stroke-width="1.6"/>
+<circle cx="600" cy="700" r="114" fill="#F6D9C8" stroke="#14284B" stroke-width="1.6"/>
+<text x="600" y="203" text-anchor="middle" font-size="21" fill="#14284B" stroke="#F6D9C8" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Kéter</tspan> · Primer Móvil · <tspan fill="#B8431A">1 día</tspan></text>
+<text x="600" y="255" text-anchor="middle" font-size="21" fill="#14284B" stroke="#DCE6EE" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Jojmá</tspan> · Estrellas fijas · <tspan fill="#B8431A">25.800 años</tspan></text>
+<text x="600" y="307" text-anchor="middle" font-size="21" fill="#14284B" stroke="#E9F0F5" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Biná</tspan> · Saturno · <tspan fill="#B8431A">29,5 años</tspan></text>
+<text x="600" y="359" text-anchor="middle" font-size="21" fill="#14284B" stroke="#DCE6EE" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Jésed</tspan> · Júpiter · <tspan fill="#B8431A">11,9 años</tspan></text>
+<text x="600" y="411" text-anchor="middle" font-size="21" fill="#14284B" stroke="#E9F0F5" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Guevurá</tspan> · Marte · <tspan fill="#B8431A">1,9 años</tspan></text>
+<text x="600" y="463" text-anchor="middle" font-size="21" fill="#14284B" stroke="#F6D9C8" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Tiféret</tspan> · Sol · <tspan fill="#B8431A">1 año</tspan></text>
+<text x="600" y="515" text-anchor="middle" font-size="21" fill="#14284B" stroke="#E9F0F5" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Nétzaj</tspan> · Venus · <tspan fill="#B8431A">1 año</tspan></text>
+<text x="600" y="567" text-anchor="middle" font-size="21" fill="#14284B" stroke="#DCE6EE" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Hod</tspan> · Mercurio · <tspan fill="#B8431A">1 año</tspan></text>
+<text x="600" y="619" text-anchor="middle" font-size="21" fill="#14284B" stroke="#F6D9C8" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><tspan font-weight="700">Yesod</tspan> · Luna · <tspan fill="#B8431A">27,3 días</tspan></text>
+<circle cx="600" cy="700" r="62" fill="#8FB08A" stroke="#14284B" stroke-width="1.6"/>
+<text x="600" y="692" text-anchor="middle" font-size="22" font-weight="700" fill="#14284B">Maljut</text>
+<text x="600" y="718" text-anchor="middle" font-size="17" fill="#14284B">Tierra y</text>
+<text x="600" y="738" text-anchor="middle" font-size="17" fill="#14284B">elementos</text>
+<text x="60" y="1280" font-size="20" fill="#3F5878">En rojo, el tiempo que cada cielo tarda en dar la vuelta al zodiaco, visto desde la Tierra. Más lejos, más lento.</text>
+<text x="60" y="1310" font-size="20" fill="#3F5878">En crema, Kéter, Tiféret y Yesod, del pilar central del árbol; Maljut, en el centro, también es de ese pilar.</text>
+<text x="60" y="1340" font-size="20" fill="#3F5878">Orden de los planetas según Ptolomeo. Esquema simplificado, no a escala.</text>
+</svg>

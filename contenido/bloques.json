@@ -1781,9 +1781,15 @@
   "modulo": 7,
   "seccion": 2,
   "orden": 6,
-  "tipo": "texto",
+  "tipo": "imagen",
   "contenido": {
-   "html": "<h3>De las esferas a los días de la semana</h3>\n<p>El orden de los cielos explica por qué al sábado le sigue el domingo y al domingo el lunes. En la tradición helenística, cada hora del día tenía un astro regente, siguiendo el orden de las esferas de Saturno a la Luna y volviendo a empezar, y el día tomaba el nombre del astro que regía su primera hora.</p>\n<ol><li><p>Escribe la serie de los siete astros, del más lejano al más cercano: Saturno, Júpiter, Marte, Sol, Venus, Mercurio, Luna.</p></li><li><p>Empieza en Saturno, que rige la primera hora del sábado, y cuenta 24 horas por la serie. La hora 25, que es la primera del día siguiente, cae en el Sol: el domingo, <em>Sunday</em> en inglés, «día del Sol».</p></li><li><p>Sigue contando de 24 en 24 y saldrán, en orden, la Luna (lunes), Marte (martes), Mercurio (miércoles), Júpiter (jueves) y Venus (viernes).</p></li></ol>\n<p class=\"fuentes\">Fuentes: <a href=\"https://universaltruthschool.com/offers/tree-of-life/\" target=\"_blank\" rel=\"noopener\">Santos Bonacci, lámina «Tree of Life»</a> · <a href=\"https://es.wikipedia.org/wiki/Hora_planetaria\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Hora planetaria»</a> · <a href=\"https://es.wikipedia.org/wiki/Semana\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Semana»</a></p>"
+   "tipo": "esquema",
+   "url": "/img/modulo-7/diez-cielos-esquema.svg",
+   "enlace": "https://es.wikipedia.org/wiki/Sistema_ptolemaico",
+   "pie": "Esquema del curso: los cielos del cosmos geocéntrico de Ptolomeo, de la Tierra al Primer Móvil, con la sefirá del árbol de la vida que la tradición hermética asocia a cada uno y el tiempo que tarda cada cielo en dar la vuelta al zodiaco visto desde la Tierra. Simplificado y no a escala.",
+   "credito": "Esquema del curso",
+   "licencia": "Uso educativo",
+   "alt": "Nueve anillos concéntricos alrededor de la Tierra, cada uno con su sefirá, su astro y su periodo"
   }
  },
  {
@@ -1792,13 +1798,22 @@
   "orden": 7,
   "tipo": "texto",
   "contenido": {
-   "html": "<h3>Una curiosidad numerológica</h3>\n<p>Si se suman las cifras de las fechas de los tres eclipses que cruzan España entre 2026 y 2028, escritas en la forma día, mes y año, las tres dan 21: 12-08-2026 da 1+2+0+8+2+0+2+6; 02-08-2027 da 0+2+0+8+2+0+2+7; y 26-01-2028 da 2+6+0+1+2+0+2+8. La suma es correcta (comprobada por el curso); el significado que se le dé es cosa de la numerología, no de la astronomía.</p>"
+   "html": "<h3>De las esferas a los días de la semana</h3>\n<p>El orden de los cielos explica por qué al sábado le sigue el domingo y al domingo el lunes. En la tradición helenística, cada hora del día tenía un astro regente, siguiendo el orden de las esferas de Saturno a la Luna y volviendo a empezar, y el día tomaba el nombre del astro que regía su primera hora.</p>\n<ol><li><p>Escribe la serie de los siete astros, del más lejano al más cercano: Saturno, Júpiter, Marte, Sol, Venus, Mercurio, Luna.</p></li><li><p>Empieza en Saturno, que rige la primera hora del sábado, y cuenta 24 horas por la serie. La hora 25, que es la primera del día siguiente, cae en el Sol: el domingo, <em>Sunday</em> en inglés, «día del Sol».</p></li><li><p>Sigue contando de 24 en 24 y saldrán, en orden, la Luna (lunes), Marte (martes), Mercurio (miércoles), Júpiter (jueves) y Venus (viernes).</p></li></ol>\n<p class=\"fuentes\">Fuentes: <a href=\"https://universaltruthschool.com/offers/tree-of-life/\" target=\"_blank\" rel=\"noopener\">Santos Bonacci, lámina «Tree of Life»</a> · <a href=\"https://es.wikipedia.org/wiki/Hora_planetaria\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Hora planetaria»</a> · <a href=\"https://es.wikipedia.org/wiki/Semana\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Semana»</a></p>"
   }
  },
  {
   "modulo": 7,
   "seccion": 2,
   "orden": 8,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Una curiosidad numerológica</h3>\n<p>Si se suman las cifras de las fechas de los tres eclipses que cruzan España entre 2026 y 2028, escritas en la forma día, mes y año, las tres dan 21: 12-08-2026 da 1+2+0+8+2+0+2+6; 02-08-2027 da 0+2+0+8+2+0+2+7; y 26-01-2028 da 2+6+0+1+2+0+2+8. La suma es correcta (comprobada por el curso); el significado que se le dé es cosa de la numerología, no de la astronomía.</p>"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 2,
+  "orden": 9,
   "tipo": "texto",
   "contenido": {
    "html": "<h3>Para practicar</h3>\n<ol><li><p>Calcula la fecha de la Pascua de 2027 con la regla del equinoccio y la luna llena, y compárala con la fecha oficial.</p></li><li><p>Busca Saturno y Júpiter con una aplicación de cielo y anota en qué constelación está cada uno. Repite dentro de un mes: apenas se habrán movido, y por eso están tan arriba en el árbol.</p></li><li><p>Anota la posición de la Luna durante una semana, cada noche a la misma hora, y calcula cuántos grados avanza por noche. Deben salir unos 13.</p></li><li><p>¿Qué astro rige la primera hora del miércoles? Compruébalo contando con la serie de las esferas.</p></li><li><p>Comprueba con un calendario los intervalos de la tabla de los días de media estación.</p></li></ol>\n<p class=\"fuentes\">Fuentes: <a href=\"https://en.wikipedia.org/wiki/Obeliscus_Pamphilius\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Obeliscus Pamphilius»</a> · <a href=\"https://en.wikipedia.org/wiki/Tetramorph\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Tetramorph»</a></p>"
