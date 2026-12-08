@@ -36,7 +36,8 @@ MODULOS = [
 
 ARCHIVOS = {0: "modulo-00-introduccion.html", 1: "modulo-01-mirar-el-cielo.html",
             # Borradores: se cargan en la base de datos, pero el módulo sigue sin publicar
-            3: "modulo-03-cosmologias-antiguas.html", 7: "modulo-07-esoterismo.html"}
+            3: "modulo-03-cosmologias-antiguas.html", 5: "modulo-05-tierra-plana-y-geocentrismo.html",
+            7: "modulo-07-esoterismo.html"}
 
 # Versiones para el visor guardadas en el almacén propio, limitadas a 2400 px de lado mayor
 # (3600 en el mapa de Gleason) para que el móvil no se quede sin memoria al ampliarlas.
@@ -198,6 +199,17 @@ TETRAMORFOS = imagen(
     "Dibujo de un tímpano románico con Cristo dentro de la mandorla (marcada en rojo) y los cuatro seres del tetramorfos: el ángel y el águila arriba, el león y el toro abajo.",
     "Dibujo de un tímpano románico, con anotación añadida; tomado del material de origen", "Obra en dominio público")
 
+LAMINA_CAMINO_SOL = imagen(
+    "esquema", "/img/modulo-7/camino-del-sol.png", "https://es.wikipedia.org/wiki/Solsticio",
+    "Lámina del curso: la altura del Sol a mediodía a lo largo del año, vista desde el hemisferio norte, con los equinoccios, los solsticios, los días de media estación y las fiestas que la tradición sitúa en ellos. Los signos son doce tramos iguales del año contados desde el equinoccio de marzo, no las constelaciones. Es un dibujo hecho por el curso, no una medición.",
+    "Esquema del curso", "Uso educativo",
+    alt="Onda que baja por la página de marzo a marzo, con los doce signos a la izquierda y los solsticios y equinoccios marcados")
+LAMINA_CUATRO_RIOS = imagen(
+    "esquema", "/img/modulo-7/cuatro-rios.png", "https://universaltruthschool.com/offers/four-rivers/",
+    "Lámina del curso: el Edén visto desde arriba, con los cuatro ríos del Génesis (2:10-14) y los sólidos que Platón asigna a los elementos en el «Timeo», con el dodecaedro en el centro. Unir cada río con un elemento es la interpretación de Santos Bonacci; la Biblia no lo dice, y el reparto de los cuadrantes es del dibujo.",
+    "Esquema del curso, a partir de la lámina de Santos Bonacci", "Uso educativo",
+    alt="Círculo partido en cuatro por ríos ondulados, con un tetraedro, un octaedro, un cubo y un icosaedro en los cuadrantes y un dodecaedro en el centro")
+
 LOUGHCREW_C16 = imagen(
     "esquema", "/img/modulo-1/loughcrew-c16-esquema.svg", "https://knowth.com/loughcrew-cairnl.htm",
     "Dibujo simplificado de los grabados de la piedra C16 del Cairn L, en Loughcrew (Irlanda), hecho por el curso a partir de fotografías publicadas. Paul Griffin leyó los círculos solapados como un eclipse de Sol; otros investigadores los consideran motivos habituales del arte neolítico irlandés.",
@@ -327,6 +339,8 @@ EXTRAS = {
     (7, "El calendario sagrado y el cielo", "Los días de media estación"): [MEDIA_ESTACION_IA],
     (7, "Dioses y planetas", "La tabla de Athanasius Kircher"): [KIRCHER_254],
     (7, "Dioses y planetas", "El tetramorfos"): [TETRAMORFOS],
+    (7, "El calendario sagrado y el cielo", "El camino del Sol a lo largo del año"): [LAMINA_CAMINO_SOL],
+    (7, "Elementos, ciclos y edades del mundo", "Los cuatro ríos del Edén y los sólidos de Platón"): [LAMINA_CUATRO_RIOS],
     (1, SEC_PLANETAS, MOD): [
         widget("animacion", "retrogrado", "Animación", "Tres modelos comparados",
                "Un mismo bucle de Marte con tres disposiciones: la heliocéntrica de Copérnico y Kepler, la geocéntrica de Ptolomeo con epiciclos y la de la Flat Earth Society, con los planetas girando alrededor de un Sol que da vueltas sobre el centro del plano. Esquemas simplificados.")],
