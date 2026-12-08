@@ -568,6 +568,24 @@
  },
  {
   "modulo": 1,
+  "seccion": 6,
+  "orden": 8,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>El analema: el ocho que dibuja el Sol</h3>\n<p><strong>Lo que se observa.</strong> Si anotas dónde está el Sol cada día a la misma hora de reloj, por ejemplo a las 12 en punto, en un año sus posiciones dibujan en el cielo una figura en forma de ocho alargado. Esa figura se llama <strong>analema</strong>. Se puede fotografiar con una cámara fija que haga una foto a la misma hora cada pocos días, o dibujar en el suelo con la sombra de un palo.</p>\n<p><strong>Las dos medidas del ocho.</strong> De arriba abajo, el ocho mide unos 47 grados: es la diferencia de altura del Sol entre el solsticio de junio y el de diciembre, el doble de los 23,4 grados de la eclíptica que se explicaban arriba. De lado a lado es mucho más estrecho: muestra que el Sol no pasa por el punto más alto de su recorrido siempre a la misma hora de reloj, sino que se adelanta o se retrasa hasta un cuarto de hora según la época del año. Esa diferencia se llama <strong>ecuación del tiempo</strong>, y los relojes de sol antiguos la anotaban en una tabla para corregir la hora. Los dos lazos del ocho se cruzan hacia mediados de abril y hacia finales de agosto, con un par de días de diferencia según el lugar y el año.</p>\n<p><strong>La explicación moderna.</strong> La astronomía moderna atribuye el ocho a dos causas que se suman. La altura cambia por la inclinación del eje de la Tierra, como las estaciones. El adelanto y el retraso vienen de dos cosas: la órbita de la Tierra es una elipse, y la Tierra va algo más deprisa en enero, cuando está más cerca del Sol; y, por la inclinación del eje, el avance del Sol por la eclíptica no se traduce en el mismo avance de este a oeste en todas las épocas.</p>\n<p><strong>La explicación terraplanista.</strong> En el modelo plano descrito arriba, el Sol se acerca al centro en junio y se aleja en diciembre, y eso daría cuenta de la altura. En las fuentes del modelo plano que cita este curso no hemos encontrado una explicación del adelanto y el retraso que forman los lazos del ocho; si aparece, se añadirá aquí con su autor.</p>\n<p><strong>Otras lecturas.</strong> La palabra <em>analema</em> es griega: <em>análēmma</em> era el soporte o la construcción geométrica de un reloj de sol, y así la usa Vitruvio en el siglo I a. C. El divulgador australiano Santos Bonacci hace del analema la clave de varias fiestas; su lectura se recoge, con lo que se puede comprobar de ella, en el módulo 7 («Astronomía esotérica»).</p>"
+  }
+ },
+ {
+  "modulo": 1,
+  "seccion": 6,
+  "orden": 9,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Compruébalo tú mismo: el ocho con un palo</h3>\n<ol><li><p>Clava en el suelo un palo bien vertical, en un sitio que reciba sol todo el año y donde nadie lo mueva.</p></li><li><p>Una vez por semana, siempre a la misma hora, marca dónde cae la punta de su sombra.</p></li><li><p>Usa siempre la hora de invierno: cuando en tu país rija la hora de verano, mira el reloj una hora más tarde.</p></li><li><p>Al cabo de un año, los puntos dibujan el ocho del analema, en el suelo y al revés que en el cielo: la sombra es más larga cuando el Sol está más bajo.</p></li></ol>\n<p class=\"fuentes\">Fuentes: <a href=\"https://es.wikipedia.org/wiki/Analema\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Analema»</a> · <a href=\"https://es.wikipedia.org/wiki/Ecuaci%C3%B3n_del_tiempo\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Ecuación del tiempo»</a> · <a href=\"https://universaltruthschool.com/writings/analemma/\" target=\"_blank\" rel=\"noopener\">Santos Bonacci, «Analemma»</a></p>"
+  }
+ },
+ {
+  "modulo": 1,
   "seccion": 7,
   "orden": 1,
   "tipo": "texto",
@@ -1585,6 +1603,51 @@
   }
  },
  {
+  "modulo": 5,
+  "seccion": 1,
+  "orden": 1,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Qué se recoge aquí</h3>\n<p>Este apartado es un primer borrador del módulo 5. El divulgador australiano Santos Bonacci, de la escuela Universal Truth School, dedica cuatro entradas de su web a la Tierra plana. Aquí se recogen sus argumentos, atribuidos a él, con la respuesta que da el modelo de la Tierra esférica. Sirven más como historia de las cosmologías que como prueba en un sentido o en otro.</p>"
+  }
+ },
+ {
+  "modulo": 5,
+  "seccion": 1,
+  "orden": 2,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Pistas para comparar cosmologías antiguas</h3>\n<p>En la entrada «The open place of the earth», Bonacci reúne modelos antiguos que el curso estudiará en los módulos 3 y 4: la Tierra plana que flota sobre el aire de Anaxímenes, filósofo griego del siglo VI a. C.; el monte Meru, eje del mundo en las cosmologías de la India; y las cosmologías jainista y tibetana, con la Tierra como un gran disco de continentes y océanos alrededor de esa montaña central.</p>"
+  }
+ },
+ {
+  "modulo": 5,
+  "seccion": 1,
+  "orden": 3,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>El canal de Suez</h3>\n<p><strong>El argumento.</strong> Bonacci sostiene que el canal de Suez, que une el Mediterráneo con el mar Rojo sin esclusas a lo largo de unos 190 kilómetros, demuestra que la superficie del agua es plana: si la Tierra fuera curva, dice, el canal tendría que salvar la curvatura.</p>\n<p><strong>La respuesta desde el modelo esférico.</strong> En una Tierra esférica, el agua «a nivel» no es una línea recta, sino que sigue la curva, a la misma distancia del centro en todos sus puntos. Un canal entre dos mares de altura parecida no necesita esclusas en ninguno de los dos modelos: las esclusas salvan diferencias de altura del agua, no la curvatura.</p>"
+  }
+ },
+ {
+  "modulo": 5,
+  "seccion": 1,
+  "orden": 4,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Apocalipsis 20:9</h3>\n<p><strong>El argumento.</strong> El versículo dice que los ejércitos «subieron sobre la anchura de la tierra». La palabra griega es <em>plátos</em>, y Bonacci la relaciona con «plato» para leer en ella una Tierra en forma de disco.</p>\n<p><strong>Lo que dice la filología.</strong> <em>Plátos</em> significa «anchura». Que comparta raíz con palabras como «plato» o «plano» no la convierte en la descripción de un disco: el versículo habla de la extensión de la tierra, no de su forma.</p>"
+  }
+ },
+ {
+  "modulo": 5,
+  "seccion": 1,
+  "orden": 5,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Lo que no se recoge</h3>\n<p>La cuarta entrada usa el término «GloBullism», un juego de palabras despectivo contra quienes defienden la Tierra esférica. No contiene argumentos que se puedan comparar, así que el curso no la resume.</p>\n<p class=\"fuentes\">Fuentes: <a href=\"https://universaltruthschool.com/writings/\" target=\"_blank\" rel=\"noopener\">Santos Bonacci, «Writings»</a> · <a href=\"https://universaltruthschool.com/writings/the-open-place-of-the-earth/\" target=\"_blank\" rel=\"noopener\">«The open place of the earth»</a> · <a href=\"https://universaltruthschool.com/writings/horizontal-level-flat-game-set-and-match/\" target=\"_blank\" rel=\"noopener\">«Horizontal, level, flat: game, set and match»</a> · <a href=\"https://es.wikipedia.org/wiki/Canal_de_Suez\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Canal de Suez»</a></p>"
+  }
+ },
+ {
   "modulo": 7,
   "seccion": 1,
   "orden": 1,
@@ -1623,6 +1686,39 @@
    "pie": "Esquema generado con IA de los días de media estación. Tiene dos errores: redondea todos los intervalos a 40 días (compáralo con la tabla) y sus grados no siguen la convención astrológica, que pone el 0° de Aries en el equinoccio de marzo. Se deja como ejercicio de corrección.",
    "credito": "Imagen generada por IA (autor desconocido)",
    "licencia": "Uso educativo"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 1,
+  "orden": 5,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>El camino del Sol a lo largo del año</h3>\n<p>La lámina de abajo, hecha para el curso, reúne en un solo dibujo lo que se ha visto en este apartado. El año baja por la página, de marzo a marzo, y la onda roja marca la altura del Sol a mediodía vista desde el hemisferio norte: cuanto más a la derecha, más alto. Los cuatro círculos son los equinoccios y los solsticios; los cuatro puntos, los días de media estación. A la izquierda van los doce signos del zodiaco tropical, que aquí son solo doce tramos iguales del año contados desde el equinoccio de marzo, no las constelaciones (ver el módulo 1).</p>\n<p>Las fiestas que aparecen junto a cada punto son las que la tradición cristiana y la celta sitúan en esas fechas. Que una fiesta caiga cerca de un solsticio es un hecho de calendario; qué significa esa coincidencia es una lectura de cada tradición o autor, y se atribuye a quien la hace.</p>"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 1,
+  "orden": 6,
+  "tipo": "imagen",
+  "contenido": {
+   "tipo": "esquema",
+   "url": "/img/modulo-7/camino-del-sol.png",
+   "enlace": "https://es.wikipedia.org/wiki/Solsticio",
+   "pie": "Lámina del curso: la altura del Sol a mediodía a lo largo del año, vista desde el hemisferio norte, con los equinoccios, los solsticios, los días de media estación y las fiestas que la tradición sitúa en ellos. Los signos son doce tramos iguales del año contados desde el equinoccio de marzo, no las constelaciones. Es un dibujo hecho por el curso, no una medición.",
+   "credito": "Esquema del curso",
+   "licencia": "Uso educativo",
+   "alt": "Onda que baja por la página de marzo a marzo, con los doce signos a la izquierda y los solsticios y equinoccios marcados"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 1,
+  "orden": 7,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Santos Bonacci: el analema y las fiestas</h3>\n<p>El divulgador australiano Santos Bonacci, de la escuela Universal Truth School, toma el <strong>analema</strong>, el ocho que dibuja el Sol si se anota su posición cada día a la misma hora (explicado en el módulo 1), como clave de varias fiestas. La tabla separa lo que él afirma de lo que se puede comprobar.</p>\n<table class=\"tabla\">\n<thead><tr><th>Lo que afirma Bonacci</th><th>Lo que se puede comprobar</th></tr></thead>\n<tbody>\n<tr><td>El ocho mide 47° de alto, de trópico a trópico.</td><td>Correcto: es el doble de la inclinación de la eclíptica, 23,4°.</td></tr>\n<tr><td>El cruce del ocho cae hacia el 15 de abril y el 29 de agosto.</td><td>Correcto, con un par de días de margen según el año y el lugar.</td></tr>\n<tr><td>El analema es el camino del Sol por la eclíptica.</td><td>Impreciso: es la posición del Sol a una hora fija de reloj. El camino por la eclíptica es otra cosa (módulo 1).</td></tr>\n<tr><td>Jesús nace en un solsticio y Juan el Bautista en el otro.</td><td>Las fechas litúrgicas son el 25 de diciembre y el 24 de junio, junto a los dos solsticios. El Evangelio de Juan (3:30) pone en boca del Bautista: «Es necesario que él crezca y que yo mengüe». La relación con el Sol que crece y mengua es una lectura simbólica, que hacen también otros autores.</td></tr>\n<tr><td>«Analema» viene de «Ana» y de <em>lemma</em>, «cordero».</td><td>Los diccionarios no lo recogen: es una palabra griega, <em>análēmma</em>, que designaba el soporte o el trazado geométrico de un reloj de sol.</td></tr>\n<tr><td>«Nazaret» significa «de Sirio».</td><td>No hemos encontrado ninguna fuente filológica que lo respalde. La etimología más citada lo relaciona con el hebreo <em>netzer</em>, «brote».</td></tr>\n</tbody>\n</table>\n<p class=\"fuentes\">Fuentes: <a href=\"https://universaltruthschool.com/writings/analemma/\" target=\"_blank\" rel=\"noopener\">Santos Bonacci, «Analemma»</a> · <a href=\"https://es.wikipedia.org/wiki/Analema\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Analema»</a> · <a href=\"https://en.wikipedia.org/wiki/Nazareth\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Nazareth»</a></p>"
   }
  },
  {
@@ -1678,7 +1774,7 @@
   "orden": 5,
   "tipo": "texto",
   "contenido": {
-   "html": "<h3>Una curiosidad numerológica</h3>\n<p>Si se suman las cifras de las fechas de los tres eclipses que cruzan España entre 2026 y 2028, escritas en la forma día, mes y año, las tres dan 21: 12-08-2026 da 1+2+0+8+2+0+2+6; 02-08-2027 da 0+2+0+8+2+0+2+7; y 26-01-2028 da 2+6+0+1+2+0+2+8. La suma es correcta (comprobada por el curso); el significado que se le dé es cosa de la numerología, no de la astronomía.</p>"
+   "html": "<h3>El árbol de la vida como mapa del cielo</h3>\n<p>El árbol de la vida de la cábala tiene diez esferas, llamadas <strong>sefirot</strong>. En la tradición hermética, cada una se asocia a uno de los cielos del cosmos geocéntrico de Ptolomeo, de la Tierra al último. La lámina de Santos Bonacci sobre el árbol se apoya en esa correspondencia: subir por el árbol sería atravesar los cielos. La cábala se estudia a fondo en el curso de Cábala hermética; aquí solo interesa como mapa del cielo.</p>\n<table class=\"tabla\">\n<thead><tr><th>Sefirá</th><th>Cielo</th><th>Tiempo que tarda en dar la vuelta al zodiaco</th></tr></thead>\n<tbody>\n<tr><td>Kéter</td><td>Primer Móvil</td><td>Arrastra todo el cielo en un día</td></tr>\n<tr><td>Jojmá</td><td>Estrellas fijas, el zodiaco</td><td>Unos 25.800 años (la precesión)</td></tr>\n<tr><td>Biná</td><td>Saturno</td><td>29,5 años</td></tr>\n<tr><td>Jésed</td><td>Júpiter</td><td>11,9 años</td></tr>\n<tr><td>Guevurá</td><td>Marte</td><td>1,9 años</td></tr>\n<tr><td>Tiféret</td><td>Sol</td><td>1 año</td></tr>\n<tr><td>Nétzaj</td><td>Venus</td><td>1 año de media</td></tr>\n<tr><td>Hod</td><td>Mercurio</td><td>1 año de media</td></tr>\n<tr><td>Yesod</td><td>Luna</td><td>27,3 días</td></tr>\n<tr><td>Maljut</td><td>La Tierra y los cuatro elementos</td><td>Quieta, en el centro</td></tr>\n</tbody>\n</table>\n<p><strong>Por qué ese orden.</strong> Los astrónomos antiguos ponían más lejos el astro que más tarda en recorrer el zodiaco, y el árbol respeta ese orden. El Sol, Venus y Mercurio tardan lo mismo vistos desde la Tierra, porque nunca se separan mucho; por eso los antiguos discutían su orden. El de la tabla es el de Ptolomeo.</p>\n<p><strong>Lo que dice cada modelo.</strong> Para el modelo geocéntrico, la tabla describe el cosmos tal como es. Para la astronomía moderna, describe bien lo que se ve desde el suelo, pero los planetas giran alrededor del Sol; según ella, Venus y Mercurio nunca se alejan del Sol en el cielo porque sus órbitas son interiores a la de la Tierra. El árbol conserva la vista antigua.</p>\n<p><strong>Lo que añade Bonacci.</strong> Pone Plutón en Kéter, Neptuno en Jojmá y Urano en Da'at, una esfera oculta del árbol. Esos planetas se descubrieron en 1930, 1846 y 1781, así que esa parte no puede venir de la tradición antigua: es una adaptación moderna.</p>"
   }
  },
  {
@@ -1687,7 +1783,67 @@
   "orden": 6,
   "tipo": "texto",
   "contenido": {
-   "html": "<h3>Para practicar</h3>\n<ol><li><p>Calcula la fecha de la Pascua de 2027 con la regla del equinoccio y la luna llena, y compárala con la fecha oficial.</p></li><li><p>Comprueba con un calendario los intervalos de la tabla de los días de media estación.</p></li></ol>\n<p class=\"fuentes\">Fuentes: <a href=\"https://en.wikipedia.org/wiki/Obeliscus_Pamphilius\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Obeliscus Pamphilius»</a> · <a href=\"https://en.wikipedia.org/wiki/Tetramorph\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Tetramorph»</a></p>"
+   "html": "<h3>De las esferas a los días de la semana</h3>\n<p>El orden de los cielos explica por qué al sábado le sigue el domingo y al domingo el lunes. En la tradición helenística, cada hora del día tenía un astro regente, siguiendo el orden de las esferas de Saturno a la Luna y volviendo a empezar, y el día tomaba el nombre del astro que regía su primera hora.</p>\n<ol><li><p>Escribe la serie de los siete astros, del más lejano al más cercano: Saturno, Júpiter, Marte, Sol, Venus, Mercurio, Luna.</p></li><li><p>Empieza en Saturno, que rige la primera hora del sábado, y cuenta 24 horas por la serie. La hora 25, que es la primera del día siguiente, cae en el Sol: el domingo, <em>Sunday</em> en inglés, «día del Sol».</p></li><li><p>Sigue contando de 24 en 24 y saldrán, en orden, la Luna (lunes), Marte (martes), Mercurio (miércoles), Júpiter (jueves) y Venus (viernes).</p></li></ol>\n<p class=\"fuentes\">Fuentes: <a href=\"https://universaltruthschool.com/offers/tree-of-life/\" target=\"_blank\" rel=\"noopener\">Santos Bonacci, lámina «Tree of Life»</a> · <a href=\"https://es.wikipedia.org/wiki/Hora_planetaria\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Hora planetaria»</a> · <a href=\"https://es.wikipedia.org/wiki/Semana\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Semana»</a></p>"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 2,
+  "orden": 7,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Una curiosidad numerológica</h3>\n<p>Si se suman las cifras de las fechas de los tres eclipses que cruzan España entre 2026 y 2028, escritas en la forma día, mes y año, las tres dan 21: 12-08-2026 da 1+2+0+8+2+0+2+6; 02-08-2027 da 0+2+0+8+2+0+2+7; y 26-01-2028 da 2+6+0+1+2+0+2+8. La suma es correcta (comprobada por el curso); el significado que se le dé es cosa de la numerología, no de la astronomía.</p>"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 2,
+  "orden": 8,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Para practicar</h3>\n<ol><li><p>Calcula la fecha de la Pascua de 2027 con la regla del equinoccio y la luna llena, y compárala con la fecha oficial.</p></li><li><p>Busca Saturno y Júpiter con una aplicación de cielo y anota en qué constelación está cada uno. Repite dentro de un mes: apenas se habrán movido, y por eso están tan arriba en el árbol.</p></li><li><p>Anota la posición de la Luna durante una semana, cada noche a la misma hora, y calcula cuántos grados avanza por noche. Deben salir unos 13.</p></li><li><p>¿Qué astro rige la primera hora del miércoles? Compruébalo contando con la serie de las esferas.</p></li><li><p>Comprueba con un calendario los intervalos de la tabla de los días de media estación.</p></li></ol>\n<p class=\"fuentes\">Fuentes: <a href=\"https://en.wikipedia.org/wiki/Obeliscus_Pamphilius\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Obeliscus Pamphilius»</a> · <a href=\"https://en.wikipedia.org/wiki/Tetramorph\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Tetramorph»</a></p>"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 3,
+  "orden": 1,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Los cuatro ríos del Edén y los sólidos de Platón</h3>\n<p>El Génesis (2:10-14) cuenta que del Edén salía un río que se partía en cuatro brazos: el Pisón, el Guijón, el Tigris y el Éufrates. Platón, en el <em>Timeo</em>, hace corresponder cada uno de los cuatro elementos con un sólido regular: el fuego con el tetraedro, el aire con el octaedro, el agua con el icosaedro y la tierra con el cubo. El quinto sólido, el dodecaedro, dice que el dios lo usó para el conjunto del universo. Más tarde, Aristóteles añadió un quinto elemento, el <strong>éter</strong>, propio de los cielos.</p>\n<p>Santos Bonacci une las dos cosas en una lámina: cada río del Edén sería uno de los elementos. La Biblia no lo dice; es su interpretación. La tabla recoge su reparto, separando lo que viene de Platón y de la física corriente de lo que añade él.</p>\n<table class=\"tabla\">\n<thead><tr><th>Elemento</th><th>Sólido (Platón)</th><th>Caras</th><th>Estado de la materia</th><th>Sentido (Bonacci)</th><th>Reino (Bonacci)</th></tr></thead>\n<tbody>\n<tr><td>Éter</td><td>Dodecaedro</td><td>12</td><td>Espacio</td><td>Tacto</td><td>Ángel</td></tr>\n<tr><td>Fuego</td><td>Tetraedro</td><td>4</td><td>Luz</td><td>Vista</td><td>Humano</td></tr>\n<tr><td>Aire</td><td>Octaedro</td><td>8</td><td>Gas</td><td>Oído</td><td>Animal</td></tr>\n<tr><td>Agua</td><td>Icosaedro</td><td>20</td><td>Líquido</td><td>Gusto</td><td>Planta</td></tr>\n<tr><td>Tierra</td><td>Cubo</td><td>6</td><td>Sólido</td><td>Olfato</td><td>Mineral</td></tr>\n</tbody>\n</table>\n<p>Platón no llama éter al dodecaedro: esa unión es posterior. La lámina de Bonacci tiene además una columna que iguala el fuego con el nitrógeno, que el curso no recoge porque no se corresponde con ninguna de las dos tradiciones. La lámina del curso que acompaña este apartado dibuja el Edén visto desde arriba con los cinco sólidos; el reparto de los ríos entre los cuadrantes es del dibujo, no de la Biblia.</p>"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 3,
+  "orden": 2,
+  "tipo": "imagen",
+  "contenido": {
+   "tipo": "esquema",
+   "url": "/img/modulo-7/cuatro-rios.png",
+   "enlace": "https://universaltruthschool.com/offers/four-rivers/",
+   "pie": "Lámina del curso: el Edén visto desde arriba, con los cuatro ríos del Génesis (2:10-14) y los sólidos que Platón asigna a los elementos en el «Timeo», con el dodecaedro en el centro. Unir cada río con un elemento es la interpretación de Santos Bonacci; la Biblia no lo dice, y el reparto de los cuadrantes es del dibujo.",
+   "credito": "Esquema del curso, a partir de la lámina de Santos Bonacci",
+   "licencia": "Uso educativo",
+   "alt": "Círculo partido en cuatro por ríos ondulados, con un tetraedro, un octaedro, un cubo y un icosaedro en los cuadrantes y un dodecaedro en el centro"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 3,
+  "orden": 3,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>El gran año y las edades del mundo</h3>\n<p><strong>El gran año.</strong> Bonacci da 24.000 años a la vuelta completa de la precesión, la cifra que propuso el yogui indio Sri Yukteswar en <em>La ciencia sagrada</em> (1894). La astronomía actual mide unos 25.800 años (ver «La precesión», en el módulo 1). Yukteswar dividía ese ciclo en edades, o <em>yugas</em>, que suben y bajan.</p>\n<p><strong>Las edades del mundo.</strong> Hesíodo, en <em>Trabajos y días</em> (siglo VIII a. C.), cuenta cinco razas humanas: de oro, de plata, de bronce, de los héroes y de hierro. Ovidio, en las <em>Metamorfosis</em>, las deja en cuatro metales. Bonacci reparte esas cuatro edades a lo largo del año como si fueran estaciones: primavera, verano, otoño e invierno. Es su lectura; ni Hesíodo ni Ovidio las relacionan con las estaciones.</p>"
+  }
+ },
+ {
+  "modulo": 7,
+  "seccion": 3,
+  "orden": 4,
+  "tipo": "texto",
+  "contenido": {
+   "html": "<h3>Lecturas para seguir</h3>\n<p>Para leer las fuentes antiguas de este módulo: Arato, <em>Fenómenos</em> (siglo III a. C.), un poema que describe las constelaciones; Platón, <em>Timeo</em>, por los elementos y los sólidos; Cicerón, <em>Sobre la naturaleza de los dioses</em>, por la idea antigua de un cosmos vivo y ordenado; y Hesíodo, <em>Trabajos y días</em>, por las edades del mundo. Santos Bonacci recomienda además un grupo de tratados antiguos y medievales de astrología, que se recogen en el curso de Cábala hermética.</p>\n<p class=\"fuentes\">Fuentes: <a href=\"https://universaltruthschool.com/offers/four-rivers/\" target=\"_blank\" rel=\"noopener\">Santos Bonacci, lámina «Four Rivers»</a> · <a href=\"https://universaltruthschool.com/about/\" target=\"_blank\" rel=\"noopener\">Santos Bonacci, «About»</a> · <a href=\"https://es.wikipedia.org/wiki/S%C3%B3lido_plat%C3%B3nico\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Sólido platónico»</a> · <a href=\"https://es.wikipedia.org/wiki/Edades_del_hombre\" target=\"_blank\" rel=\"noopener\">Wikipedia, «Edades del hombre»</a> · <a href=\"https://en.wikipedia.org/wiki/The_Holy_Science\" target=\"_blank\" rel=\"noopener\">Wikipedia, «The Holy Science»</a></p>"
   }
  }
 ]
