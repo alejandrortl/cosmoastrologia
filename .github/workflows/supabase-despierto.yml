@@ -1,0 +1,36 @@
+# Mantiene despierto el proyecto de Supabase (cosmoastrologia + app TCG).
+# Supabase pausa los proyectos gratuitos tras 7 días sin actividad:
+# este flujo hace una consulta pequeña cada 3 días.
+name: Supabase despierto
+
+on:
+  schedule:
+    - cron: "17 6 */3 * *"   # cada 3 días a las 06:17 UTC
+  workflow_dispatch:          # botón para lanzarlo a mano
+
+permissions:
+  actions: write              # para reactivar este flujo (ver último paso)
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Consulta a Supabase
+        run: |
+          for i in 1 2 3; do
+            code=$(curl -s -o respuesta.txt -w "%{http_code}" -X POST \
+              "https://gjkvcdkidjxenhfgxvkc.supabase.co/rest/v1/rpc/tcg_ping" \
+              -H "apikey: sb_publishable_G1TkZy2turQoRMREgLqsNQ_hZbcLteH" \
+              -H "Content-Type: application/json" -d '{}')
+            echo "Intento $i → HTTP $code: $(cat respuesta.txt)"
+            [ "$code" = "200" ] && exit 0
+            sleep 30
+          done
+          echo "Supabase no responde (¿proyecto pausado?)"; exit 1
+
+      # GitHub desactiva los flujos programados si el repo pasa 60 días sin cambios.
+      # Esto lo vuelve a activar en cada ejecución para que nunca caduque.
+      - name: Evitar que GitHub desactive el flujo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/${{ github.repository }}/actions/workflows/supabase-despierto.yml/enable" || true
