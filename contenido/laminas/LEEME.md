@@ -22,7 +22,7 @@ Cuatro láminas que ponen dos modelos uno al lado del otro, del nivel básico al
 | 3 · Día, noche y estaciones (globo y plano) | Módulo 1, «El Sol, las estaciones y la eclíptica», explicación terraplanista → `img/modulo-1/lamina-dia-estaciones.png` |
 | 4 · ¿Por qué retroceden los planetas? (Ptolomeo y Copérnico) | Módulo 1, «Los planetas», explicación moderna → `img/modulo-1/lamina-retrogrado.png` |
 
-Se exportan en PNG a 1,5× (1800 × 2250 px).
+Se exportaron en PNG a tamaño normal (1200 × 1500 px).
 
 ### Estilo común (para portadas e infografías)
 
