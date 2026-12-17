@@ -231,6 +231,29 @@ LOUGHCREW_IA = imagen(
     "Imagen generada por IA con Gemini", "Uso educativo",
     alt="Infografía con la piedra de Loughcrew, un esquema de eclipse y la luz del amanecer entrando en una tumba")
 
+# Láminas comparativas hechas en Canva (diseño «Cosmoastrología · Láminas comparativas»); ver contenido/laminas/LEEME.md
+PIE_CANVA = " Lámina del curso hecha en Canva con formas dibujadas, sin fotos ni imágenes de IA; no a escala."
+LAMINA_GLOBO_PLANO = imagen(
+    "esquema", "/img/modulo-1/lamina-globo-plano.png", "https://es.wikipedia.org/wiki/Tierra_plana",
+    "Lámina comparativa, nivel básico: qué forma tiene la Tierra según el modelo del globo y según el plano, con lo que afirma cada uno y quién lo sostiene, y lo que los dos tienen que explicar." + PIE_CANVA,
+    "Esquema del curso", "Uso educativo",
+    alt="Dos columnas: a la izquierda una esfera con ecuador y meridianos; a la derecha un disco bajo una bóveda, con el Polo Norte en el centro y un anillo de hielo en el borde")
+LAMINA_GEO_HELIO = imagen(
+    "esquema", "/img/modulo-1/lamina-geo-helio.png", "https://es.wikipedia.org/wiki/Heliocentrismo",
+    "Lámina comparativa, nivel básico: la Tierra en el centro (Aristóteles, Ptolomeo) frente al Sol en el centro (Aristarco, Copérnico, Kepler, Galileo), con el orden de los astros de cada modelo y lo que explica cada uno del día y del año." + PIE_CANVA,
+    "Esquema del curso", "Uso educativo",
+    alt="Dos sistemas de anillos concéntricos: a la izquierda con la Tierra en el centro y el Sol en el cuarto anillo; a la derecha con el Sol en el centro y la Tierra en el tercero")
+LAMINA_DIA_ESTACIONES = imagen(
+    "esquema", "/img/modulo-1/lamina-dia-estaciones.png", "https://es.wikipedia.org/wiki/Estaci%C3%B3n_del_a%C3%B1o",
+    "Lámina comparativa, nivel intermedio: el día, la noche y las estaciones según el globo (eje inclinado 23,4°) y según el plano (el Sol como un foco que gira entre los trópicos), con las medidas del Sol que da cada uno y quién las da." + PIE_CANVA,
+    "Esquema del curso", "Uso educativo",
+    alt="A la izquierda, el Sol ilumina media Tierra con el eje inclinado; a la derecha, un disco visto desde arriba con los trópicos y un foco de luz sobre el de Cáncer")
+LAMINA_RETROGRADO = imagen(
+    "esquema", "/img/modulo-1/lamina-retrogrado.png", "https://es.wikipedia.org/wiki/Movimiento_retr%C3%B3grado",
+    "Lámina comparativa, nivel avanzado: por qué Marte parece retroceder según Ptolomeo (epiciclo y deferente) y según Copérnico (la Tierra adelanta a Marte por el carril interior), con la tercera vía de Tycho Brahe." + PIE_CANVA,
+    "Esquema del curso", "Uso educativo",
+    alt="A la izquierda, Marte en un círculo pequeño cuyo centro gira alrededor de la Tierra; a la derecha, la Tierra y Marte en órbitas alrededor del Sol, alineados en oposición")
+
 SEC_POLARIS = "El movimiento de las estrellas y el misterio de Polaris"
 SEC_SOL = "El Sol, las estaciones y la eclíptica"
 SEC_LUNA = "La Luna y sus fases"
@@ -285,7 +308,8 @@ EXTRAS = {
         widget("interactivo", "cuatro-modelos", "Interactivo", "Los cuatro modelos",
                "Las dos preguntas combinadas. Toca un modelo para ver qué culturas lo usaron."),
         widget("interactivo", "linea-tiempo", "Interactivo", "Línea del tiempo",
-               "Qué modelo usó cada cultura, de la más antigua a hoy. Dos franjas en una barra: convivieron dos modelos o su lectura se debate. El detalle está en el texto que sigue.")],
+               "Qué modelo usó cada cultura, de la más antigua a hoy. Dos franjas en una barra: convivieron dos modelos o su lectura se debate. El detalle está en el texto que sigue."),
+        LAMINA_GLOBO_PLANO, LAMINA_GEO_HELIO],
     (1, SEC_POLARIS, OBS): [
         widget("animacion", "arcos-polaris", "Animación", "Observación",
                "Una noche mirando al polo celeste, en el hemisferio norte y en el sur: las estrellas dejan arcos en torno a cada polo. Cambia de hemisferio con los botones."),
@@ -316,7 +340,8 @@ EXTRAS = {
     (1, SEC_POLARIS, OTRAS): [CELLARIUS_PTOLOMEO, GRABADO_FLAMMARION, MAPA_COSMAS],
     (1, SEC_SOL, PLANO): [
         widget("interactivo", "sol-dos-modelos", "Interactivo", "Dos modelos: moderno y plano",
-               "El mismo año explicado por los dos modelos. Arriba, la Tierra inclinada alrededor del Sol; abajo, el Sol girando sobre el plano entre los trópicos. Esquemas, no a escala.")],
+               "El mismo año explicado por los dos modelos. Arriba, la Tierra inclinada alrededor del Sol; abajo, el Sol girando sobre el plano entre los trópicos. Esquemas, no a escala."),
+        LAMINA_DIA_ESTACIONES],
     (1, SEC_SOL, OTRAS): [
         CELLARIUS_ESPIRAL,
         widget("interactivo", "puertas-enoc", "Interactivo", "Según el Libro de Enoc",
@@ -349,7 +374,8 @@ EXTRAS = {
     (7, "Elementos, ciclos y edades del mundo", "Los cuatro ríos del Edén y los sólidos de Platón"): [LAMINA_CUATRO_RIOS],
     (1, SEC_PLANETAS, MOD): [
         widget("animacion", "retrogrado", "Animación", "Tres modelos comparados",
-               "Un mismo bucle de Marte con tres disposiciones: la heliocéntrica de Copérnico y Kepler, la geocéntrica de Ptolomeo con epiciclos y la de la Flat Earth Society, con los planetas girando alrededor de un Sol que da vueltas sobre el centro del plano. Esquemas simplificados.")],
+               "Un mismo bucle de Marte con tres disposiciones: la heliocéntrica de Copérnico y Kepler, la geocéntrica de Ptolomeo con epiciclos y la de la Flat Earth Society, con los planetas girando alrededor de un Sol que da vueltas sobre el centro del plano. Esquemas simplificados."),
+        LAMINA_RETROGRADO],
     (1, SEC_FIGURAS, "Las figuras que conviene aprender primero"): [
         widget("interactivo", "figuras-cielo", "Interactivo", "Observación",
                "Elige una figura y mírala primero solo con sus estrellas, como en el cielo; o ponte a prueba. El mapa tiene el norte arriba y el este a la izquierda, como el cielo al mirar hacia arriba. Estrellas y líneas: d3-celestial de Olaf Frohn (catálogo Hipparcos).")],
