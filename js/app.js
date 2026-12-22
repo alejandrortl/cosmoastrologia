@@ -82,7 +82,8 @@ async function portada() {
           <span class="titulo-modulo"><span class="visualmente-oculto">Módulo ${m.numero}: </span>${esc(m.titulo)}</span>
           <span class="resumen-modulo">${esc(m.resumen)}</span>
           <span class="estado">${m.publicado ? 'Disponible para leer y escuchar' : 'En preparación'}</span>
-        </span>`;
+        </span>
+        <img class="miniatura-modulo" src="${portadaModulo(m.slug, true)}" alt="" width="640" height="360" loading="lazy" decoding="async">`;
       return `<li>${m.publicado
         ? `<a class="fila-modulo" href="/modulo/${m.slug}" data-enlace>${dentro}</a>`
         : `<div class="fila-modulo">${dentro}</div>`}</li>`;
@@ -91,6 +92,16 @@ async function portada() {
     lista.innerHTML = `<li class="aviso">No se ha podido cargar el temario. Comprueba tu conexión y recarga la página.</li>`;
   }
   lista.removeAttribute('aria-busy');
+  // Si falta la portada de un módulo, la fila se queda como antes, solo con texto
+  lista.querySelectorAll('.miniatura-modulo').forEach((img) => {
+    img.addEventListener('error', () => img.remove(), { once: true });
+  });
+}
+
+// Portada de cada módulo (esquema del curso, 1600 × 900): img/portadas/<slug>.webp,
+// generada con contenido/portadas/generar-portadas.mjs. La miniatura mide 640 × 360.
+function portadaModulo(slug, pequena = false) {
+  return `/img/portadas/${encodeURIComponent(slug)}${pequena ? '-pequena' : ''}.webp`;
 }
 
 /* ---------------- Módulo ---------------- */
@@ -175,7 +186,8 @@ async function paginaModulo(slug) {
 
   principal.innerHTML = `
     <div class="modulo">
-      <header class="encabezado-modulo">
+      <header class="encabezado-modulo con-portada">
+        <img class="portada-modulo" src="${portadaModulo(modulo.slug)}" alt="Portada del módulo, un esquema del curso: ${esc(etiqueta)}, ${esc(modulo.titulo)}" width="1600" height="900" decoding="async">
         <p class="numero">${etiqueta}</p>
         <h1>${esc(modulo.titulo)}</h1>
         ${modulo.resumen ? `<p class="resumen">${esc(modulo.resumen)}</p>` : ''}
@@ -202,6 +214,12 @@ async function paginaModulo(slug) {
         </nav>
       </article>
     </div>`;
+
+  // Sin portada, el número y el título se ven como texto
+  principal.querySelector('.portada-modulo')?.addEventListener('error', (e) => {
+    e.target.closest('.encabezado-modulo').classList.remove('con-portada');
+    e.target.remove();
+  }, { once: true });
 
   // Si una foto no carga, se deja el pie con el enlace a la fuente
   principal.querySelectorAll('.figura-imagen img').forEach((img) => {

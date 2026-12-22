@@ -214,6 +214,17 @@ a.fila-modulo .numero-modulo { color: var(--oro); }
   font-family: var(--sans); font-size: .82rem; color: var(--tinta-suave);
 }
 a.fila-modulo .estado { color: var(--lapis); }
+/* Miniatura de la portada del módulo, a la derecha en pantallas anchas */
+.miniatura-modulo { display: none; }
+@media (min-width: 640px) {
+  .fila-modulo:has(.miniatura-modulo) { grid-template-columns: 3.25rem 1fr 11rem; }
+  .miniatura-modulo {
+    display: block; width: 11rem; height: auto; aspect-ratio: 16 / 9; align-self: center;
+    border-radius: 8px; border: 1px solid var(--linea);
+  }
+  div.fila-modulo .miniatura-modulo { opacity: .7; }
+  a.fila-modulo:hover .miniatura-modulo { border-color: var(--oro); }
+}
 
 /* ---------- Página de módulo ---------- */
 
@@ -239,6 +250,16 @@ a.fila-modulo .estado { color: var(--lapis); }
 .encabezado-modulo { max-width: var(--medida); margin-bottom: 1rem; }
 .encabezado-modulo .numero {
   font-family: var(--sans); font-size: .95rem; color: var(--oro); margin: 0 0 .5rem;
+}
+/* Portada del módulo: lleva dentro el número y el título, que se dejan solo para lectores de pantalla */
+.portada-modulo {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  border-radius: 12px; border: 1px solid var(--linea); margin: 0 0 1.25rem;
+}
+:root:not([data-letra-grande]) .encabezado-modulo.con-portada .numero,
+:root:not([data-letra-grande]) .encabezado-modulo.con-portada h1 {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
 }
 .encabezado-modulo h1 {
   font-weight: 300; font-size: clamp(2.3rem, 7vw, 3.8rem);
